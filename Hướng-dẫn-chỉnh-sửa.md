@@ -1,3 +1,5 @@
+Xin hãy compile bằng **xelatex**. Khuyến khích sử dụng builder **latexmk**.
+
 Cấu trúc của khóa luận được định hình ở tệp tin [thesis.tex](https://github.com/ntvy95/UITBAThesisLATEX/blob/master/thesis.tex), muốn mò code chỉnh sửa thì bắt đầu ở đó. Nếu ngôn ngữ chính của khóa luận là tiếng Việt thì cứ để y nguyên vậy. Trong trường hợp nếu ngôn ngữ chính của khóa luận là tiếng Anh thì thay bằng: `\selectlanguage{english}` và uncomment dòng `\begin{otherlanguage}{vietnamese}` và dòng `\end{otherlanguage}`.
 
 Hầu hết các ví dụ thêm hình, bảng và từ viết tắt cũng như cross-reference đều nằm ở [Chapter1/Chapter1.tex](https://github.com/ntvy95/UITBAThesisLATEX/blob/master/Chapter1/Chapter1.tex). Đối với underline thì nên dùng `ul` của package [soul](https://tex.stackexchange.com/a/9552/133465).

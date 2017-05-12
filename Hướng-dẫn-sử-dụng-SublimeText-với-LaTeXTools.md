@@ -1,3 +1,0 @@
-Cài đặt [Sublime Text](https://www.sublimetext.com/) và [LaTeXTools](https://github.com/SublimeText/LaTeXTools), **đọc kỹ** và làm theo hướng dẫn. Sau đó chỉnh lại cài đặt thành compiler **xelatex** theo hướng dẫn ở [đây](https://tex.stackexchange.com/a/284794/133465).
-
-Trong trường hợp gặp lỗi `Empty bibliography` thì hãy xem trang [Biber Support](https://github.com/SublimeText/LaTeXTools/wiki/Biber-Support) để biết cách sửa lỗi.

@@ -1,6 +1,6 @@
 ### Tại sao nên dùng Sublime Text?
 
-Vì UI đẹp. Với mình thì editor gớm sẽ dẫn đến năng suất kém. Ngoài ra Sublime Text tuy rằng có yêu cầu purchase nhưng đây hoàn toàn là vấn đề đạo đức hơn là vấn đề về chức năng hay pháp lý ([chi tiết](https://forum.sublimetext.com/t/how-long-is-the-evaluation/273)). Nếu hầu bao của bạn đủ chi ra 60 USD thì nên bỏ tiền ra mua để support development của Sublime.
+Vì UI đẹp. Với mình thì editor gớm sẽ dẫn đến năng suất kém. Ngoài ra Sublime Text tuy rằng có yêu cầu purchase nhưng đây là vấn đề đạo đức hơn là vấn đề về chức năng hay pháp lý ([chi tiết](https://forum.sublimetext.com/t/how-long-is-the-evaluation/273)). Nếu hầu bao của bạn đủ chi ra 60 USD thì nên bỏ tiền ra mua để support development của Sublime.
 
 ### Tui nên xài theme gì cho đẹp?
 
